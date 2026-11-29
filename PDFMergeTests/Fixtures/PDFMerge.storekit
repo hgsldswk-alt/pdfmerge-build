@@ -1,0 +1,46 @@
+{
+  "identifier": "53401928",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "6517062081",
+      "localizations": [
+        {
+          "description": "Unlock all Premium tools once. No subscription.",
+          "displayName": "Unlock Premium",
+          "locale": "en_US"
+        },
+        {
+          "description": "一次买断解锁全部高级功能，无订阅。",
+          "displayName": "解锁高级版",
+          "locale": "zh_CN"
+        },
+        {
+          "description": "一次買斷解鎖所有進階功能，無訂閱。",
+          "displayName": "解鎖進階版",
+          "locale": "zh_TW"
+        },
+        {
+          "description": "買い切りですべてのプレミアム機能を解除。サブスクなし。",
+          "displayName": "プレミアムを解除",
+          "locale": "ja_JP"
+        }
+      ],
+      "productID": "com.hgsldswk.pdfmerge.pro",
+      "referenceName": "Unlock Premium",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA"
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
